@@ -1,6 +1,9 @@
 # BlueBrochure
 这是一个JavaScript库，为你提供快速使用且美观的Web页面控件。其中包括标题、图片、色卡、注释等等内容可供快速使用，能够为以大量文字为主的说明、介绍页面提供统一的控件设计。项目由AI编写。
 
+查看这个库的示例页面：https://yuanmingyang2007.github.io/BlueBrochure/demo.html
+
+
 ## 控件速查
 
 ### `<notice color="#颜色代码"/>`
